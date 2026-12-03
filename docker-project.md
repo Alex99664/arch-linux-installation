@@ -2,7 +2,7 @@
 title: Docker and Docker Compose Project
 ---
 
-Docker Project: Deploying Uptime Kuma Using Docker Compose
+
 Author: Alex Anagnost
 Course: CYB-3353 – System administration
 Date: November 22, 2026
