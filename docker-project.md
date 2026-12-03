@@ -1,6 +1,3 @@
----
-title: Docker and Docker Compose Project
----
 
 # Docker Project: Deploying Uptime Kuma Using Docker Compose
 
