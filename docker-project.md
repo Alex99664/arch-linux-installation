@@ -77,7 +77,9 @@ I configured the application to bind to 127.0.0.1 rather than exposing it direct
 
 The persistent Docker volume ensures that account information, monitoring configurations, and application data remain available when the container is restarted or recreated using the same volume.
 
-![Docker Compose Configuration](./Docker%20Compose%20configuration.webp)
+![Docker Compose configuration](<Docker Compose configuration.png>)
+
+
 6. Troubleshooting Configuration Errors
 During the initial configuration process, I encountered several errors related to the formatting of the YAML file.
 
@@ -162,7 +164,7 @@ sudo docker compose ps
 
 The output displayed the Uptime Kuma container with a healthy status, confirming that the application had been successfully deployed.
 
-![Container Deployment](./container%20demployment%282%29.webp)
+![Container deployment](<container demployment.png>)
 
 9. Accessing Uptime Kuma Through SSH
 Since the application was configured to use the virtual machine's loopback address, I could not access the dashboard directly using the virtual machine's IP address.
@@ -199,7 +201,9 @@ The dashboard displayed the following results:
 - HTTP response: 200 OK
 The successful HTTP response confirmed that Uptime Kuma was functioning as intended and could communicate with external websites from within the Docker container.
 
-![Uptime Kuma Dashboard](./uptime-dashboard.webp)
+
+![Uptime Kuma dashboard](<uptime-dashboard.png>)
+
 11. Managing the Docker Container
 One of the benefits of Docker Compose is that the application can be managed using a small number of commands.
 
